@@ -1,0 +1,20 @@
+{
+  "name": "awkward_pandas",
+  "package": "awkward-pandas",
+  "version": "1.0.0",
+  "title": "مكتبة awkward_pandas — مكتبة awkward_pandas للغة APL للغة APL",
+  "description": "مكتبة awkward_pandas للغة APL. كلمات عربية للغة APL تلف حزمة awkward_pandas.",
+  "entry": "awkward_pandas_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "awkward-pandas"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "awkward_pandas"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-awkward_pandas"
+}
